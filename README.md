@@ -26,17 +26,11 @@ pip install -r requirements.txt
 
 ## Example Usage
 
-Run structural parsing:
-
+```bash
 python parse_pdb.py data/example.pdb
-
-Extract chains and residues:
-
 python extract_chains_residues.py data/example.pdb
-
-Compute structural metrics:
-
 python structural_metrics.py data/example.pdb
+```
 
 ## Example Structure
 
