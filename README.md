@@ -6,15 +6,17 @@ These scripts demonstrate simple structural analysis workflows commonly used in 
 
 ## Repository Structure
 
+```
 protein-analysis-tools/
 │
-├ parse_pdb.py                # Parse PDB structures
-├ extract_chains_residues.py  # Extract chains and residues
-├ structural_metrics.py       # Compute structural metrics
-├ requirements.txt
+├── parse_pdb.py                # Parse PDB structures
+├── extract_chains_residues.py  # Extract chains and residues
+├── structural_metrics.py       # Compute structural metrics
+├── requirements.txt
 │
-└ data/
-   └ example.pdb              # Example structure (PDB ID: 1CRN)
+└── data/
+    └── example.pdb             # Example structure (PDB ID: 1CRN)
+```
 
 ## Installation
 
